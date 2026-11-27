@@ -61,7 +61,7 @@
   {{/* Hugo Blox Theme Engine Initialization */}}
   {{/* Uses get_theme_config helper for backward-compatible config resolution */}}
   {{ $theme_config := partialCached "functions/get_theme_config" . "theme_config" }}
-  {{ partial "functions/theme_generator.html" $theme_config }}
+  {{ partialCached "functions/theme_generator.html" $theme_config "theme_generator" }}
 
   {{/* Demo Theme Pack Styles (if enabled) */}}
   {{ if site.Params.hugoblox.header.theme_picker }}
@@ -69,9 +69,9 @@
   {{ end }}
 
   {{/* Tailwind CSS v4 Processing */}}
-  {{/* In development/server mode or sveltia dev, call directly to avoid __hdeferred unresolved placeholders during FastRender/preview */}}
+  {{/* In development/server mode or sveltia dev, call directly with partialCached to avoid __hdeferred unresolved placeholders during FastRender/preview without recompiling CSS on all 12,000+ pages */}}
   {{ if or hugo.IsServer (eq hugo.Environment "sveltia") }}
-    {{ partial "css.html" . }}
+    {{ partialCached "css.html" . "tailwind-css" }}
   {{ else }}
     {{ with (templates.Defer (dict "key" "tailwind-css")) }}
       {{ partial "css.html" . }}
@@ -102,12 +102,12 @@
   {{ end }}
 
   {{/* Progressive Web App (PWA) Icon - SVG preferred */}}
-  {{ $icon := partial "functions/get_site_icon" 32 }}
+  {{ $icon := partialCached "functions/get_site_icon" 32 32 }}
   {{ with $icon.resource }}
     <link rel="icon" type="{{ $icon.type }}" href="{{ .RelPermalink }}" />
   {{ end }}
   {{/* Apple Touch Icon - requires PNG */}}
-  {{ $icon_apple := partial "functions/get_site_icon" 180 }}
+  {{ $icon_apple := partialCached "functions/get_site_icon" 180 180 }}
   {{ if not $icon_apple.is_svg }}
     {{ with $icon_apple.resource }}
       <link rel="apple-touch-icon" type="image/png" href="{{ .RelPermalink }}" />
@@ -153,7 +153,7 @@
     {{ end }}
     {{ $twitter_card = "summary" }}
   {{ else }}
-    {{ $icon_og := partial "functions/get_site_icon" 512 }}
+    {{ $icon_og := partialCached "functions/get_site_icon" 512 512 }}
     {{ with $icon_og.resource }}
       {{ $og_image = .Permalink }}
     {{ end }}
@@ -203,9 +203,9 @@
   <title>{{$title}}</title>
 
   {{/* Typography: font loading, font families, and sizes */}}
-  {{ partial "functions/typography.html" $theme_config }}
+  {{ partialCached "functions/typography.html" $theme_config "typography" }}
   {{/* Layout tokens: radius and spacing */}}
-  {{ partial "functions/layout_tokens.html" $theme_config }}
+  {{ partialCached "functions/layout_tokens.html" $theme_config "layout_tokens" }}
 
   {{ if .Params.design.background.image.filename }}
     {{/* See Hugo note on linking assets in styles: https://github.com/gohugoio/hugoThemes#common-permalink-issues */}}
