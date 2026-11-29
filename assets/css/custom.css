@@ -71,6 +71,25 @@ a.ref-cite:hover, a[href^="#ref-"]:hover {
   text-decoration: underline;
 }
 
+/* Empêcher les tableaux et le code inline dans les cellules de déborder dans la marge de droite (TOC) */
+.prose table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.prose th,
+.prose td {
+  overflow-wrap: break-word;
+}
+
+.prose td code,
+.prose th code {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
 /* Forcer des couleurs standards (Hex/RGB) pour Disqus pour éviter l'erreur oklch de embed.js */
 #disqus_thread,
 #disqus_thread * {

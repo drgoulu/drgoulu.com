@@ -2,6 +2,8 @@ github.com/HugoBlox/kit/modules/blox v0.0.0-20260527025321-61f41d3667f1 h1:JBLSL
 github.com/HugoBlox/kit/modules/blox v0.0.0-20260527025321-61f41d3667f1/go.mod h1:0F2Ss2NeylmaBP7+qx0U6zFPeMZ9NoLbAQakKXDqygo=
 github.com/HugoBlox/kit/modules/integrations/netlify v1.3.0 h1:OP7H3ZaN9cXQrGEzOXt2uD1IRD1MNFGbI5qIM75gth8=
 github.com/HugoBlox/kit/modules/integrations/netlify v1.3.0/go.mod h1:UuppRGml2K1EmlDkN+HemycohgZLjOy0QPGYOnoPnY4=
+github.com/drgoulu/3dmol4hugo v0.0.0-20261127072616-a1a9763d1a86 h1:JrKV18UahTS0Kjn6stCAoWouuQOwgf40AkXxSaxGlAI=
+github.com/drgoulu/3dmol4hugo v0.0.0-20261127072616-a1a9763d1a86/go.mod h1:vasbaIJetj0+we6VsRer0dkzJuYjauu1HIRAvAy3vFk=
 github.com/drgoulu/backlinks4hugo v0.0.0-20260926201124-4b65945a0620 h1:X/X/d5djfQfy1NYq61j+ckIQSj+2bnxuxgf12+fMb2c=
 github.com/drgoulu/backlinks4hugo v0.0.0-20260926201124-4b65945a0620/go.mod h1:ZTmoeSc9o7+7GqAh1gxqija7rq5cCt3VpX9NGtMxQbA=
 github.com/drgoulu/headless-cms v0.0.0-20260922195411-0d741f896343 h1:akdSbldeR2FAMVps04QpZEd86CxP4/1k89vQx3apuJQ=

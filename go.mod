@@ -8,6 +8,7 @@ require (
 )
 
 require (
+	github.com/drgoulu/3dmol4hugo v0.0.0-20261127072616-a1a9763d1a86 // indirect
 	github.com/drgoulu/backlinks4hugo v0.0.0-20260926201124-4b65945a0620 // indirect
 	github.com/drgoulu/headless-cms v0.0.0-20260922195411-0d741f896343 // indirect
 	github.com/drgoulu/openbook4hugo v0.0.0-20260930072802-4597e1317a2c // indirect

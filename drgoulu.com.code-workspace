@@ -8,6 +8,9 @@
     },
     {
       "path": "../headless-cms"
+    },
+    {
+      "path": "../3dmol4hugo"
     }
   ],
   "settings": {

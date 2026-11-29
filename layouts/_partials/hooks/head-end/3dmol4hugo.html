@@ -1,0 +1,5 @@
+{{ partial "3dmol/css.html" . }}
+{{- if or (.HasShortcode "molecule") (.HasShortcode "3dmol") -}}
+  <script src="https://3Dmol.org/build/3Dmol-min.js" onload="window.addEventListener('load',function(){if(window.$3Dmol&&$3Dmol.autoload&&(!$3Dmol.viewers||!Object.keys($3Dmol.viewers).length)){$3Dmol.autoload();}});if(document.readyState==='complete'&&window.$3Dmol&&$3Dmol.autoload&&(!$3Dmol.viewers||!Object.keys($3Dmol.viewers).length)){$3Dmol.autoload();}"></script>
+  {{- .Scratch.Set "3dmol_loaded" true -}}
+{{- end -}}
