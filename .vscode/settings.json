@@ -1,4 +1,5 @@
 {
+  "npm.packageManager": "pnpm",
   "cSpell.language": "fr,fr-FR,en,en-US",
   "cSpell.enabledLanguageIds": [
     "markdown",
