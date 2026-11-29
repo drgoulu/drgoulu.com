@@ -12,7 +12,7 @@ tags:
 categories:
   - Comment
 slug: ''
-coverImage: ''
+coverImage: https://drgoulu.com/posts/2010/images/41fc5fd4e31c34907ca2011dbb74ed61.gif
 summary: Intégration de représentations 3D interactives de molécules et protéines dans Hugo avec 3Dmol.js et le module 3dmol4hugo.
 ---
 
@@ -22,17 +22,17 @@ Mais là j'avais trouvé un gif animé tout fait sur Wikipedia, et s'il existe d
 
 J'ai donc "vibe codé" un nouveau module Hugo : 
 
-## [**3dmol4hugo**](https://github.com/drgoulu/3dmol4hugo)
+## **[3dmol4hugo](https://github.com/drgoulu/3dmol4hugo)**
 
-Il permet d'intégrer directement des représentations 3D interactives de [molécules](w:Molécule) et de [protéines](w:Protéine) en s'appuyant sur la bibliothèque [3Dmol.js](https://3dmol.csb.pitt.edu/).
+Il permet d'intégrer directement des représentations 3D interactives de molécules et de protéines en s'appuyant sur la bibliothèque [3Dmol.js](https://3dmol.csb.pitt.edu/).
 
-Le shortcode  supporte les identifiants [**PubChem**](w:) (`cid`), les codes de la [**Protein Data Bank**](w:) (`pdb`), ainsi que les fichiers de structures moléculaires locaux ou distants (`.sdf`, `.mol2`, `.xyz`, `.pdb`, `.cif`, `.cube`) avec différents styles de rendu (`stick`, `sphere`, `cartoon`, `line`, `cross`), surfaces, rotation automatique (`spin`) et liens de référence.
+Le shortcode  supporte les identifiants **PubChem** (`cid`), les codes de la **Protein Data Bank** (`pdb`), ainsi que les fichiers de structures moléculaires locaux ou distants (`.sdf`, `.mol2`, `.xyz`, `.pdb`, `.cif`, `.cube`) avec différents styles de rendu (`stick`, `sphere`, `cartoon`, `line`, `cross`), surfaces, rotation automatique (`spin`) et liens de référence.
 
 ### Exemples:
 
 #### 1. PubChem (par identifiant `cid`)
 
-Idéal pour afficher rapidement n'importe quelle petite molécule connue, comme la [caféine](w:) (`cid="2519"`), avec rotation continue sur l'axe vertical par défaut :
+Idéal pour afficher rapidement n'importe quelle petite molécule connue, comme la caféine (`cid="2519"`), avec rotation continue sur l'axe vertical par défaut :
 
 {{< 3dmol cid="2519" show_reference="true" >}}
 
@@ -60,7 +60,7 @@ On peut également ajouter une légende personnalisée (`caption`) qui conserve 
 
 #### 3. Fichier local ou distant (`.sdf`, `.mol2`, `.xyz`, `.pdb`)
 
-Placez votre fichier exporté (par exemple depuis MolDraw ou [Avogadro](<w:Avogadro (logiciel)>)) dans `static/molecules/` ou directement dans le dossier de l'article (_Page Bundle_) :
+Placez votre fichier exporté (par exemple depuis MolDraw ou Avogadro) dans `static/molecules/` ou directement dans le dossier de l'article (_Page Bundle_) :
 
 ##### - Benzène (`static/molecules/benzene.sdf`, sans rotation automatique)
 
