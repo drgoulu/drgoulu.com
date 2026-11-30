@@ -8,6 +8,7 @@
     "dev": "pnpm run backlinks && hugo server --disableFastRender",
     "dev:sveltia": "./scripts/dev-sveltia.sh",
     "dev:sveltia:pagefind": "./scripts/dev-sveltia.sh --pagefind",
+    "update:hugo": "./scripts/update-hugo.sh",
     "backlinks": "go run github.com/drgoulu/backlinks4hugo",
     "build": "pnpm run backlinks && hugo --cleanDestinationDir --gc --minify && pnpm run pagefind",
     "pagefind": "pagefind --site public"
