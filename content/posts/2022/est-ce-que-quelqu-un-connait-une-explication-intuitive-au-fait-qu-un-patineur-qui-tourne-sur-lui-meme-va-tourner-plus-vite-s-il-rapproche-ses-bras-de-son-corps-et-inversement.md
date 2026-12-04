@@ -1,22 +1,22 @@
 ---
 title: Est-ce que quelqu'un connait une explication intuitive au fait qu'un patineur qui tourne sur lui-même va tourner plus vite s'il rapproche ses bras de son corps et inversement ?
-slug: est-ce-que-quelqu-un-connait-une-explication-intuitive-au-fait-qu-un-patineur-qui-tourne-sur-lui-meme-va-tourner-plus-vite-s-il-rapproche-ses-bras-de-son-corps-et-inversement
-date: '2022-06-10'
+date: 2022-06-10
 draft: false
-categories:
-- Quora
 tags:
-- physique
-- vitesse
-- rotation
-- mecanique
-- mouvement
+  - physique
+  - vitesse
+  - rotation
+  - mecanique
+  - mouvement
+categories:
+  - Quora
+slug: est-ce-que-quelqu-un-connait-une-explication-intuitive-au-fait-qu-un-patineur-qui-tourne-sur-lui-meme-va-tourner-plus-vite-s-il-rapproche-ses-bras-de-son-corps-et-inversement
 coverImage: ./images/quora.png
 ---
 
-*Réponse publiée [sur Quora](https://fr.quora.com/Est-ce-que-quelquun-connait-une-explication-intuitive-au-fait-quun-patineur-qui-tourne-sur-lui-m%C3%AAme-va-tourner-plus-vite-sil-rapproche-ses-bras-de-son-corps-et-inversement/answer/Dr-Goulu)*
+_Réponse publiée_ _[sur Quora](https://fr.quora.com/Est-ce-que-quelquun-connait-une-explication-intuitive-au-fait-quun-patineur-qui-tourne-sur-lui-m%C3%AAme-va-tourner-plus-vite-sil-rapproche-ses-bras-de-son-corps-et-inversement/answer/Dr-Goulu)_
 
-la [Quantité de mouvement](w:)de quelque chose qui tourne s'appelle le [Moment cinétique](w:), et les deux se conservent pour un système isolé.
+la Quantité de mouvementde quelque chose qui tourne s'appelle le Moment cinétique, et les deux se conservent pour un système isolé.
 
 Intuitivement "si un truc bouge sans être influencé par autre chose, il continue à bouger, il s'il tourne, il va continuer à tourner", comme une toupie par exemple.
 
@@ -30,4 +30,4 @@ Et inversement.
 
 Petite expérience que vous pouvez faire au boulot, sans patinoire :
 
-[https://www.youtube.com/watch?v=...](https://www.youtube.com/watch?v=G6XSK72zZJc)
+{{< youtube "G6XSK72zZJc" >}}

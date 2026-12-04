@@ -12,21 +12,27 @@ slug: molecules-dete-et-divers
 coverImage: ./images/41fc5fd4e31c34907ca2011dbb74ed61.gif
 ---
 
-{{< figure alt="représentation 3D de la molécule de menthol (wikipedia)" caption="représentation 3D de la molécule de menthol (wikipedia)" link="http://fr.wikipedia.org/wiki/Menthol" src="./images/41fc5fd4e31c34907ca2011dbb74ed61.gif" width="256" >}}
+Il fait chaud et vous appréciez le goût rafraîchissant de la menthe ? Dites merci au menthol, la molécule contenue dans ces plantes, et désormais également synthétisée par l'industrie chimico-alimentaire. Le menthol a la propriété d'agir chimiquement sur les récepteurs de notre bouche normalement sensibles à la température des aliments, en particulier via un canal ionique TRP [1](#ref-1), le TRPM8 qui nous signale qu'un aliment est agréablement frais.
 
-Il fait chaud et vous appréciez le goût rafraîchissant de la menthe ? Dites merci au [menthol](w:), la molécule contenue dans ces plantes, et désormais également synthétisée par l'industrie chimico-alimentaire. Le menthol a la propriété d'agir chimiquement sur les récepteurs de notre bouche normalement sensibles à la température des aliments, en particulier via un [canal ionique TRP](w:en:Transient_receptor_potential) [[1]](#ref-1), le TRPM8 qui nous signale qu'un aliment est agréablement frais.
+{{< 3dmol caption="Menthol" cid="1254" show_reference="true" >}}
 
-Il y a quelque temps on nous annonçait l'arrivée d'un "super menthol" 200 fois plus rafraîchissant : l'[iciline](w:en:icilin).  En attendant l'apparition de crèmes glacées chaudes un de ces jours, l'iciline est utilisée dans la recherche sur les canaux TRP [[2]](#ref-2).
+Il y a quelque temps on nous annonçait l'arrivée d'un "super menthol" 200 fois plus rafraîchissant : l'iciline.  En attendant l'apparition de crèmes glacées chaudes un de ces jours, l'iciline est utilisée dans la recherche sur les canaux TRP [2](#ref-2)
 
-[![](./images/4e40e296398fc6ce7855580c5e4dddbe.png "TRP")](./images/4e40e296398fc6ce7855580c5e4dddbe.png) les 6 TRP thermo sensibles
+{{< figure caption="les 6 TRP thermo sensibles" src="images/4e40e296398fc6ce7855580c5e4dddbe.png" >}}
 
-A l'inverse, la [capsaïcine](w:) contenue dans les piments excite TRPV1, un canal sensible au chaud, voire [nociceptif](w:nociception) : il provoque la douleur et des réactions physiologiques associées à la brûlure comme la transpiration. Evidemment, tout dépend de la concentration de capsaïcine dans les piments consommés, mesurée par l'[échelle de Scoville](w:) qui s'applique aussi au poivre et au gingembre. Par contre, la cannelle, l'ail et le raifort de la moutarde japonaise agissent sur TRPA1, le canal du "trop froid". Etonnant non ? Pourtant on apprécie ces condiments l'été et les picotements qu'ils provoquent ne nous font pas transpirer.
+A l'inverse, la capsaïcine contenue dans les piments excite TRPV1, un canal sensible au chaud, voire nociceptif : il provoque la douleur et des réactions physiologiques associées à la brûlure comme la transpiration. Evidemment, tout dépend de la concentration de capsaïcine dans les piments consommés, mesurée par l'échelle de Scoville qui s'applique aussi au poivre et au gingembre. Par contre, la cannelle, l'ail et le raifort de la moutarde japonaise agissent sur TRPA1, le canal du "trop froid". Etonnant non ? Pourtant on apprécie ces condiments l'été et les picotements qu'ils provoquent ne nous font pas transpirer.
 
 En passant, la capsaïcine est une molécule vraiment étonnante: elle provoque de l'euphorie en stimulant la production d'endorphines, en réaction à la sensation de brûlure  j'imagine. Elle est utilisée dans les armes non létales comme les sprays d'autodéfense "au poivre", mais est pourtant assez toxique pour vous tuer si vous avez la mauvaise idée de vous en injecter quelques dizaines de milligrammes. A part ça, certains utilisent la capsaïcine pour le dopage des chevaux !
 
+{{< 3dmol caption="Capsaicine" cid="1548943" >}}
+
 Vous pouvez admirer la [capsaïcine en 3D ici](http://www.edinformatics.com/interactive_molecules/3D/capsaicin_molecule.htm) et en profiter pour découvrir [JMOL](https://web.archive.org/web/20100722110704/http://jmol.sourceforge.net/) et [Qutemol](https://web.archive.org/web/20101210070617/http://qutemol.sourceforge.net/), ce qui ouvre le chapitre "divers".
 
-Aimez-vous les asperges ? Si oui, vous avez _peut-être_ remarqué que vous en "profitiez" une deuxième fois en urinant après en avoir consommé. L'odeur caractéristique est du [méthyl-mercaptan](w:Méthanethiol#Asperges) produit par la digestion de l'[asparagine](w:), un acide aminé soufré abondant dans les asperges. Ce qui est surprenant, c'est le "_peut-être_", car  il est très  possible que vous n'ayez jamais remarqué cette odeur particulière, alors que d'autres personnes  y sont extrêmement sensibles [[3]](#ref-3) car c'est un gène qui confère cette faculté particulière de l'odorat.
+(edit du 30.11.2026 : les molécules sont désormais directement visibles en 3D grâce à [3dmol4hugo](/2026/11/29/2026/molecules-en-3d-dans-hugo-avec-3dmol4hugo/))
+
+Aimez-vous les asperges ? Si oui, vous avez _peut-être_ remarqué que vous en "profitiez" une deuxième fois en urinant après en avoir consommé. L'odeur caractéristique est du méthyl-mercaptan produit par la digestion de l'asparagine, un acide aminé soufré abondant dans les asperges. Ce qui est surprenant, c'est le "_peut-être_", car  il est très  possible que vous n'ayez jamais remarqué cette odeur particulière, alors que d'autres personnes  y sont extrêmement sensibles[3](#ref-3) car c'est un gène qui confère cette faculté particulière de l'odorat.
+
+{{< 3dmol caption="Asparagine" cid="6267" show_reference="true" >}}
 
 Enfin, si vous avez une processeur à plus de 2 coeurs, vous n'avez plus aucune excuse pour ne pas [participer à BOINC](/2007/01/20/calcul-distribue-avec-boinc/), et au projet [Rosetta@home](http://boinc.bakerlab.org/rosetta/) en particulier, qui étudie la structure en 3D de protéines. Avec un peu de chance, vous aussi vous deviendrez célèbre pendant 24 heures :
 
